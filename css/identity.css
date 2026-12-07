@@ -1,23 +1,41 @@
-/* Storefront design system, shared across all pages. */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+
+/* Storefront design system, unified with hcmue-management-system. */
 :root {
-  --accent:#216b39;
-  --accent-dark:#174c29;
-  --accent-light:#e8f1e7;
-  --paper:#fff;
-  --ink:#202620;
-  --muted:#586358;
-  --line:#dde4db;
-  --panel:#f4f7f2;
+  --hcmue-primary:#1e3a5f;
+  --hcmue-primary-hover:#162d4a;
+  --accent:#1e3a5f;
+  --accent-dark:#162d4a;
+  --accent-light:#f0f4f8;
+  --paper:#ffffff;
+  --ink:#0f172a;
+  --muted:#64748b;
+  --line:#e2e8f0;
+  --panel:#f8fafc;
   --warm:#945013;
-  --focus:#a64d00;
-  --radius:6px;
-  --danger:#b3261e;
+  --focus:#1e3a5f;
+  --radius:8px;
+  --danger:#dc2626;
 }
 body {
-  font-family:"Segoe UI",Arial,sans-serif;
+  font-family:'Be Vietnam Pro',Inter,system-ui,-apple-system,sans-serif;
   background:var(--panel);
+  color:var(--ink);
   font-size:15px;
   line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+::-webkit-scrollbar {
+  width:7px;
+  height:7px;
+}
+::-webkit-scrollbar-track {
+  background:transparent;
+}
+::-webkit-scrollbar-thumb {
+  background:#cbd5e1;
+  border-radius:9999px;
 }
 h1,h2,h3 {
   letter-spacing:normal;
